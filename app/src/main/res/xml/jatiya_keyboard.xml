@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    android:keyWidth="10%p"
+    android:horizontalGap="2dp"
+    android:verticalGap="4dp"
+    android:keyHeight="52dp">
+
+    <!-- ১ম সারি -->
+    <Row>
+        <Key android:codes="2457" android:keyLabel="ঙ" android:keyEdgeFlags="left"/>
+        <Key android:codes="2479" android:keyLabel="য"/>
+        <Key android:codes="2465" android:keyLabel="ড"/>
+        <Key android:codes="2474" android:keyLabel="প"/>
+        <Key android:codes="2463" android:keyLabel="ট"/>
+        <Key android:codes="2458" android:keyLabel="চ"/>
+        <Key android:codes="2460" android:keyLabel="জ"/>
+        <Key android:codes="2489" android:keyLabel="হ"/>
+        <Key android:codes="2455" android:keyLabel="গ"/>
+        <Key android:codes="2524" android:keyLabel="ড়" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- ২য় সারি -->
+    <Row>
+        <Key android:codes="2499" android:keyLabel="ৃ" android:horizontalGap="5%p" android:keyEdgeFlags="left"/>
+        <Key android:codes="2497" android:keyLabel="ু"/>
+        <Key android:codes="2495" android:keyLabel="ি"/>
+        <Key android:codes="2494" android:keyLabel="া"/>
+        <Key android:codes="2509" android:keyLabel="্"/>
+        <Key android:codes="2476" android:keyLabel="ব"/>
+        <Key android:codes="2453" android:keyLabel="ক"/>
+        <Key android:codes="2468" android:keyLabel="ত"/>
+        <Key android:codes="2470" android:keyLabel="দ" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- ৩য় সারি -->
+    <Row>
+        <Key android:codes="-1" android:keyLabel="⇧" android:keyWidth="15%p" android:isModifier="true" android:isSticky="true" android:keyEdgeFlags="left"/>
+        <Key android:codes="2503" android:keyLabel="ে"/>
+        <Key android:codes="2507" android:keyLabel="ো"/>
+        <Key android:codes="2504" android:keyLabel="ৈ"/>
+        <Key android:codes="2480" android:keyLabel="র"/>
+        <Key android:codes="2472" android:keyLabel="ন"/>
+        <Key android:codes="2488" android:keyLabel="স"/>
+        <Key android:codes="2478" android:keyLabel="ম"/>
+        <Key android:codes="-5" android:keyLabel="⌫" android:keyWidth="15%p" android:isRepeatable="true" android:keyEdgeFlags="right"/>
+    </Row>
+
+    <!-- ৪র্থ সারি -->
+    <Row android:rowEdgeFlags="bottom">
+        <Key android:codes="-2" android:keyLabel="?১২৩" android:keyWidth="15%p" android:keyEdgeFlags="left"/>
+        <Key android:codes="44" android:keyLabel="," android:keyWidth="12%p"/>
+        <Key android:codes="32" android:keyLabel="জাতীয়" android:keyWidth="46%p" android:isRepeatable="true"/>
+        <Key android:codes="2404" android:keyLabel="।" android:keyWidth="12%p"/>
+        <Key android:codes="-4" android:keyLabel="↵" android:keyWidth="15%p" android:keyEdgeFlags="right"/>
+    </Row>
+</Keyboard>
